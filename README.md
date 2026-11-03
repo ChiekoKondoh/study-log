@@ -1,3 +1,8 @@
+##2026/11/03
+* **自作アプリ制作(IC.ReservationSystem)** :
+  - [ ] ManagementDAO.java
+  - [ ] management.jsp
+
 ##2026/10/15
 * **FE試験対策(科目A)** :
   - [x] chapter1-1〜1-6 : Flashcard
