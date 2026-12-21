@@ -1,4 +1,4 @@
-##2026/11/03
+##2026/12/22
 * **自作アプリ制作(IC.ReservationSystem)** :
   - [ ] ManagementDAO.java
   - [ ] management.jsp
