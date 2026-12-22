@@ -1,7 +1,11 @@
+##2026/12/23
+* **自作アプリ制作(IC.ReservationSystem)** :
+  - [ ] ManagementServlet　見直し
+
 ##2026/12/22
 * **自作アプリ制作(IC.ReservationSystem)** :
-  - [ ] ManagementDAO.java
-  - [ ] management.jsp
+  - [x] ManagementDAO.java
+  - [ ] management.jsp　→必要なし。
 
 ##2026/10/15
 * **FE試験対策(科目A)** :
