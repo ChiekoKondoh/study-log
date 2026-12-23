@@ -1,6 +1,11 @@
+##2026/12/24
+* **自作アプリ制作(IC.ReservationSystem)** :
+  - [ ] reservation.jsp を見直す
+
+
 ##2026/12/23
 * **自作アプリ制作(IC.ReservationSystem)** :
-  - [ ] ManagementServlet　見直し
+  - [x] ManagementServlet　見直し
 
 ##2026/12/22
 * **自作アプリ制作(IC.ReservationSystem)** :
